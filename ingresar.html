@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ingresar · SISTEC SOLUTIONS</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="barra"><div class="ancho"><a class="marca" href="index.html">SISTEC SOLUTIONS</a></div></header>
+    <main class="ancho pagina">
+      <form class="tarjeta formulario" id="ingreso">
+        <h1>Ingresar</h1>
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" required />
+        <label for="contrasena">Contraseña</label>
+        <input id="contrasena" name="contrasena" type="password" autocomplete="current-password" required />
+        <p class="error" role="alert" hidden></p>
+        <button class="boton" type="submit">Ingresar</button>
+        <p>¿No tiene cuenta? <a href="registro.html">Crear cuenta</a></p>
+      </form>
+    </main>
+    <script src="cuentas.js"></script>
+  </body>
+</html>

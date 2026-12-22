@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crear cuenta · SISTEC SOLUTIONS</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="barra"><div class="ancho"><a class="marca" href="index.html">SISTEC SOLUTIONS</a></div></header>
+    <main class="ancho pagina">
+      <form class="tarjeta formulario" id="registro">
+        <h1>Crear cuenta</h1>
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="80" />
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="120" />
+        <label for="contrasena">Contraseña (mínimo 8 caracteres)</label>
+        <input id="contrasena" name="contrasena" type="password" autocomplete="new-password" required minlength="8" maxlength="128" />
+        <div class="casilla">
+          <input id="terminos" name="terminos" type="checkbox" />
+          <span><label for="terminos">Acepto los</label> <a href="terminos.html" target="_blank">Términos y Condiciones</a></span>
+        </div>
+        <div class="casilla">
+          <input id="privacidad" name="privacidad" type="checkbox" />
+          <span><label for="privacidad">Acepto la</label> <a href="privacidad.html" target="_blank">Política de Privacidad</a></span>
+        </div>
+        <p class="error" role="alert" hidden></p>
+        <button class="boton" type="submit" disabled>Registrar</button>
+        <p>¿Ya tiene cuenta? <a href="ingresar.html">Ingresar</a></p>
+      </form>
+    </main>
+    <script src="cuentas.js"></script>
+  </body>
+</html>

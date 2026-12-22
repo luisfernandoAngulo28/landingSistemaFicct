@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SISTEC SOLUTIONS S.R.L.</title>
+    <meta
+      name="description"
+      content="Sistemas web de gestión administrativa para instituciones académicas."
+    />
+    <link rel="stylesheet" href="estilos.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="barra">
+      <div class="ancho">
+        <a class="marca" href="#inicio">SISTEC SOLUTIONS</a>
+        <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">
+          Menú
+        </button>
+        <nav class="menu" id="menu" aria-label="Secciones">
+          <a href="#inicio">Inicio</a>
+          <a href="#quienes">Quiénes somos</a>
+          <a href="#mision">Misión y visión</a>
+          <a href="#servicios">Productos y servicios</a>
+          <a href="#planes">Planes</a>
+          <a href="#sistema">Sistema FICCT</a>
+          <a href="#equipo">Equipo</a>
+          <a href="#soporte">Soporte</a>
+          <a href="#contacto">Contacto</a>
+          <a href="ingresar.html">Ingresar</a>
+          <a href="registro.html">Registrarse</a>
+          <a class="boton" data-acceso>Acceder al sistema</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="portada" id="inicio">
+        <div class="ancho">
+          <h1>Gestión administrativa ordenada y trazable para instituciones académicas</h1>
+          <p>
+            Desarrollamos sistemas web que organizan la correspondencia, los trámites y la
+            planificación académica, con lectura de documentos mediante reconocimiento óptico de
+            caracteres (OCR).
+          </p>
+          <div class="acciones">
+            <a class="boton" data-acceso>Acceder al sistema</a>
+            <a class="boton boton--borde" href="#sistema">Conocer la solución</a>
+          </div>
+          <p class="nota" data-nota-acceso hidden>
+            El acceso en línea se habilitará cuando el sistema esté publicado.
+          </p>
+        </div>
+      </section>
+
+      <section id="quienes" class="alterna">
+        <div class="ancho">
+          <h2>Quiénes somos</h2>
+          <p>
+            SISTEC SOLUTIONS S.R.L. es una empresa de desarrollo de software de Santa Cruz de la
+            Sierra, Bolivia, conformada como Sociedad de Responsabilidad Limitada.
+          </p>
+          <p>
+            Diseñamos, implementamos y mantenemos sistemas web de gestión administrativa para
+            instituciones académicas, con énfasis en la trazabilidad de los procesos, la seguridad
+            de la información y el uso de tecnologías de código abierto.
+          </p>
+        </div>
+      </section>
+
+      <section id="mision">
+        <div class="ancho">
+          <h2>Misión y visión</h2>
+          <div class="rejilla">
+            <article class="tarjeta">
+              <h3>Misión</h3>
+              <p>
+                Desarrollar e implantar soluciones de software seguras y fáciles de usar, que
+                ordenen la gestión administrativa de las instituciones académicas, reduzcan los
+                tiempos de atención y conserven la trazabilidad de cada trámite.
+              </p>
+            </article>
+            <article class="tarjeta">
+              <h3>Visión</h3>
+              <p>
+                Ser una empresa de referencia en Santa Cruz y en Bolivia en sistemas de gestión para
+                la educación superior, reconocida por la calidad de su software y por el
+                acompañamiento a sus clientes.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="alterna">
+        <div class="ancho">
+          <h2>Productos y servicios</h2>
+          <ul class="rejilla">
+            <li class="tarjeta">
+              <h3>Sistema de gestión administrativa</h3>
+              <p>Licenciamiento anual en planes Básico, Profesional e Institucional.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Implementación</h3>
+              <p>Instalación, configuración y puesta en marcha en la institución.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Capacitación</h3>
+              <p>Formación del personal usuario y de los administradores.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Soporte técnico</h3>
+              <p>Atención de incidencias, mantenimiento preventivo y actualizaciones.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Desarrollo personalizado</h3>
+              <p>Adaptaciones y reportes según las necesidades de cada institución.</p>
+            </li>
+          </ul>
+          <div class="acciones"><a class="boton" href="#contacto">Solicitar información</a></div>
+        </div>
+      </section>
+
+      <section id="planes">
+        <div class="ancho">
+          <h2>Planes y precios</h2>
+          <p>Licencia anual en bolivianos. Precios estimados; la cotización final depende de la institución.</p>
+          <ul class="rejilla">
+            <li class="tarjeta plan">
+              <h3>Básico</h3>
+              <p class="precio">Bs 5.000 <span>al año</span></p>
+              <p>Una dirección de carrera o unidad, hasta 15 usuarios.</p>
+              <ul>
+                <li>Correspondencia y documentos con OCR</li>
+                <li>Solicitudes estudiantiles</li>
+                <li>Planificación académica</li>
+                <li>Perfiles de acceso y auditoría</li>
+              </ul>
+            </li>
+            <li class="tarjeta plan">
+              <h3>Profesional</h3>
+              <p class="precio">Bs 10.000 <span>al año</span></p>
+              <p>Una facultad o varias carreras, hasta 50 usuarios.</p>
+              <ul>
+                <li>Todo lo del plan Básico</li>
+                <li>Soporte técnico preferencial</li>
+                <li>Alertas predictivas (en desarrollo)</li>
+                <li>Informes PDF automáticos (en desarrollo)</li>
+              </ul>
+            </li>
+            <li class="tarjeta plan">
+              <h3>Institucional</h3>
+              <p class="precio">Bs 18.000 <span>al año</span></p>
+              <p>Universidad completa o entidad pública, usuarios ilimitados.</p>
+              <ul>
+                <li>Todo lo del plan Profesional</li>
+                <li>Despliegue dedicado</li>
+                <li>Reportes personalizados y soporte prioritario</li>
+                <li>Asistente de texto y voz (en desarrollo)</li>
+              </ul>
+            </li>
+          </ul>
+          <div class="acciones"><a class="boton" href="#contacto">Pedir una cotización</a></div>
+        </div>
+      </section>
+
+      <section id="sistema" class="alterna">
+        <div class="ancho">
+          <span class="etiqueta">FICCT · UAGRM</span>
+          <h2>Sistema para la Dirección de Carrera de Ingeniería en Sistemas</h2>
+          <p>Sistema web de uso interno. Requiere una cuenta creada por la Dirección.</p>
+          <ul class="rejilla">
+            <li class="tarjeta">
+              <h3>Acceso y auditoría</h3>
+              <p>Cuentas con perfiles y registro de las acciones realizadas.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Correspondencia y documentos</h3>
+              <p>Registro y seguimiento de oficios y sus adjuntos.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Solicitudes estudiantiles</h3>
+              <p>Temporadas de recepción, requisitos, estados y resultados.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Planificación académica</h3>
+              <p>Malla curricular, docentes, oferta, mesas y cursos.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Gestión institucional</h3>
+              <p>Postulantes, POA y eventos.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>OCR y búsqueda</h3>
+              <p>Extracción de texto con revisión humana antes de poder buscarlo.</p>
+            </li>
+            <li class="tarjeta">
+              <h3>Seguimiento</h3>
+              <p>Tablero, alertas operativas y reportes exportables.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="equipo">
+        <div class="ancho">
+          <h2>Equipo de desarrollo</h2>
+          <div class="rejilla">
+            <article class="tarjeta">
+              <h3>Santiago Torrez Vega</h3>
+              <p>Base de datos, API central, seguridad, auditoría y contenedores.</p>
+            </article>
+            <article class="tarjeta">
+              <h3>Jhosceline Villegas Acuña</h3>
+              <p>Servicio OCR, componentes inteligentes, diseño UI/UX e interfaz web.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="soporte" class="alterna">
+        <div class="ancho">
+          <h2>Soporte técnico</h2>
+          <p>
+            La licencia anual incluye soporte básico y mantenimiento preventivo. Las instituciones
+            con procesos críticos pueden contratar un plan avanzado con tiempos de respuesta
+            acordados.
+          </p>
+          <div class="rejilla">
+            <article class="tarjeta">
+              <h3>Para reportar una incidencia, indique</h3>
+              <ul>
+                <li>Nombre e institución.</li>
+                <li>Módulo en el que ocurrió el problema.</li>
+                <li>Pasos realizados, fecha y hora.</li>
+                <li>Captura de pantalla sin datos personales.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3>Atención</h3>
+              <dl>
+                <dt>Correo de soporte</dt>
+                <dd data-dato="correoSoporte" data-enlace="mailto:"></dd>
+                <dt>Horario</dt>
+                <dd data-dato="horario"></dd>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="ancho">
+          <h2>Contacto y ubicación</h2>
+          <div class="rejilla">
+            <form class="tarjeta formulario" id="form-contacto" novalidate>
+              <label for="c-nombre">Nombre</label>
+              <input id="c-nombre" name="nombre" autocomplete="name" required maxlength="80" />
+              <label for="c-correo">Correo</label>
+              <input id="c-correo" name="correo" type="email" autocomplete="email" required maxlength="120" />
+              <label for="c-mensaje">Mensaje</label>
+              <textarea id="c-mensaje" name="mensaje" rows="5" required minlength="10" maxlength="1000"></textarea>
+              <p class="nota">Usamos estos datos solo para responder. <a href="privacidad.html">Privacidad</a></p>
+              <p class="error" role="alert" hidden></p>
+              <p class="exito" role="status" hidden></p>
+              <button class="boton" type="submit">Enviar mensaje</button>
+            </form>
+            <div class="tarjeta">
+              <dl>
+                <dt>Ubicación</dt>
+                <dd data-dato="direccion"></dd>
+                <dt>Correo</dt>
+                <dd data-dato="correo" data-enlace="mailto:"></dd>
+                <dt>Teléfono o WhatsApp</dt>
+                <dd data-dato="telefono" data-enlace="tel:"></dd>
+                <dt>Repositorio</dt>
+                <dd>
+                  <a href="https://github.com/VAYozzi/SistemaFicct_Mesa"
+                    >github.com/VAYozzi/SistemaFicct_Mesa</a
+                  >
+                </dd>
+              </dl>
+              <iframe class="mapa" id="mapa" title="Mapa de ubicación" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="ancho">SISTEC SOLUTIONS S.R.L. · Santa Cruz de la Sierra · 2026</div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="sitio.js"></script>
+    <script src="contacto.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
