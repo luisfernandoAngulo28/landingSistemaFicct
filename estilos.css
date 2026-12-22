@@ -158,6 +158,22 @@ a {
 .boton:hover {
   background: var(--azul-hover);
 }
+.boton--verde {
+  background: #15803d;
+  color: #fff;
+}
+
+.boton--verde:hover {
+  background: #166534;
+}
+
+.marca img {
+  height: 36px;
+  width: auto;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
 .boton--borde {
   background: transparent;
   border-color: #8ea6cc;

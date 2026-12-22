@@ -29,10 +29,10 @@ ARCHIVOS = {
     **{f"/{n}": n for n in (
         "index.html", "registro.html", "ingresar.html", "cuenta.html",
         "terminos.html", "privacidad.html", "estilos.css", "config.js",
-        "sitio.js", "cuentas.js", "contacto.js", "chatbot.js",
+        "sitio.js", "cuentas.js", "contacto.js", "chatbot.js", "logo.png",
     )},
 }
-TIPOS = {".html": "text/html", ".css": "text/css", ".js": "text/javascript"}
+TIPOS = {".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png"}
 
 CORREO_VALIDO = re.compile(r"^[^@\s,;<>()\"]+@[^@\s,;<>()\"]+\.[A-Za-z]{2,}$")
 # Solo letras y separadores: el nombre se copia en los correos y no debe llevar enlaces.
